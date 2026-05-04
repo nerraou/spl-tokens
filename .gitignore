@@ -37,3 +37,8 @@ temp/
 
 # Coverage
 coverage/
+
+# Solana / wallet files
+*.json
+!tsconfig.json
+!package.json

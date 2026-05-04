@@ -4,7 +4,14 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "spl:init": "npx ts-node src/spl/spl_init.ts",
+    "spl:metadata": "npx ts-node src/spl/spl_metadata.ts",
+    "spl:mint": "npx ts-node src/spl/spl_mint.ts",
+    "spl:transfer": "npx ts-node src/spl/spl_transfer.ts",
+    "nft:mint": "npx ts-node src/spl/nft_mint.ts",
+    "nft:metadata": "npx ts-node src/spl/spl_metadata.ts",
+    "spl:image": "npx ts-node src/spl/spl_image.ts"
   },
   "keywords": [],
   "author": "",
@@ -16,6 +23,9 @@
     "@metaplex-foundation/umi": "^0.9.2",
     "@metaplex-foundation/umi-bundle-defaults": "^0.9.2",
     "@metaplex-foundation/umi-uploader-bundlr": "^0.9.2",
+    "@solana-program/system": "^0.12.0",
+    "@solana-program/token": "^0.13.0",
+    "@solana/kit": "^6.8.0",
     "@solana/spl-token": "^0.4.14",
     "@solana/web3.js": "^1.98.4"
   },
