@@ -9,9 +9,9 @@
     "spl:metadata": "npx ts-node src/spl/spl_metadata.ts",
     "spl:mint": "npx ts-node src/spl/spl_mint.ts",
     "spl:transfer": "npx ts-node src/spl/spl_transfer.ts",
-    "nft:mint": "npx ts-node src/spl/nft_mint.ts",
-    "nft:metadata": "npx ts-node src/spl/spl_metadata.ts",
-    "spl:image": "npx ts-node src/spl/spl_image.ts"
+    "nft:image": "npx ts-node src/nft/nft_image.ts",
+    "nft:mint": "npx ts-node src/nft/nft_mint.ts",
+    "nft:metadata": "npx ts-node src/nft/nft_metadata.ts"
   },
   "keywords": [],
   "author": "",
@@ -27,6 +27,7 @@
     "@solana-program/token": "^0.13.0",
     "@solana/kit": "^6.8.0",
     "@solana/web3.js": "^1.98.4",
+    "axios": "^1.16.0",
     "bs58": "^6.0.0"
   },
   "devDependencies": {
